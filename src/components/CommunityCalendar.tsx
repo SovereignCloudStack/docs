@@ -18,7 +18,7 @@ const CommunityCalendar: React.FunctionComponent = () => {
     return (
         <>
             <FullCalendar
-                slotDuration="00:15:00"
+                slotDuration="00:30:00"
                 slotMinTime="09:00:00"
                 slotMaxTime="18:00:00"
                 navLinks={true}
