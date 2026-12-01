@@ -27,6 +27,17 @@ npm install
 npm start
 ```
 
+### Stage development changes
+
+It is possible to preview changes at <https://docs-staging.scs.community/>:
+
+1. Commit and push your changes to a development branch and
+2. visit [Build and Deploy to staging Branch](https://github.com/SovereignCloudStack/docs/actions/workflows/build_and_staging.yml).
+3. There click `Run workflow`, select your branch and click `Run workflow` again.
+
+You branch is now being build and deployed.
+Beware at the moment there is always only one staging build deployed at the same time.
+
 ## Linting problems
 
 The repository establishes commit hooks which check the files for correctness and style.
