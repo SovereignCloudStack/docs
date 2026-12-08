@@ -25,6 +25,8 @@
     width: 500px;
     background-color: #fff;
     overflow-y: scroll;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
 .modalTitle {
@@ -37,7 +39,40 @@
 }
 
 .modalH2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     margin: 0;
+}
+
+.titleIcon {
+    flex-shrink: 0;
+    font-size: 26px;
+    line-height: 1;
+}
+
+.descriptionText {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.location {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    overflow-wrap: anywhere;
+}
+
+.inlineIcon {
+    flex-shrink: 0;
+    font-size: 18px;
+    line-height: 1.2;
+    margin-top: 2px;
+}
+
+.modalDescription a {
+    color: #0f5fe1;
+    text-decoration: underline;
 }
 
 .buttonBox {
