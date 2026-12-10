@@ -32,7 +32,7 @@
     "postinstall": "node getDocs.js && node populateStds.js && node populateClouds.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint:md": "markdownlint-cli2 \"**/*.md\"",
-    "fix:md": "markdownlint-cli2-fix \"**/*.md\"",
+    "fix:md": "markdownlint-cli2 --fix \"**/*.md\"",
     "prepare": "husky install",
     "format": "prettier --log-level warn --write \"./**/*.{jsx,js}\""
   },
